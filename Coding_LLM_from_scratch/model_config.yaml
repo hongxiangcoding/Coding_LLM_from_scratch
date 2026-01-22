@@ -1,0 +1,10 @@
+device: cpu
+vocab_size: 50257 # Vocabulary size
+context_length: 256 # Context length
+num_transformer_blocks: 12
+num_heads: 12
+head_dim: 64 # Dimension for each Q, K and V
+qkv_bias: false
+dropout_rate: 0.0
+positional_embedding_type: sinusoidal
+embedding_size: 768
